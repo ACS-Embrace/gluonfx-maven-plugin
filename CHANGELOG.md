@@ -6,6 +6,17 @@ must change to use it, minor for a new feature they can take without changes, pa
 The `-embrace` marker keeps our versions apart from Gluon's, which are published under the same name
 (`com.gluonhq:gluonfx-maven-plugin`).
 
+## 3.0.0-embrace
+
+Major version: it uses Substrate `2.0.0-embrace`, so apps must build with GraalVM 25.6.
+
+**Based on** 2.0.0-embrace.
+
+- **Substrate:** uses Embrace's Substrate `2.0.0-embrace` by default (GraalVM 25.6, with Embrace's
+  JDK 25.0.5.1 and JavaFX 24 static SDKs for Android and iOS; see Substrate's CHANGELOG.md).
+  Apps no longer need a Substrate dependency on the plugin to get it.
+- The plugin's own code is unchanged.
+
 ## 2.0.0-embrace
 
 First version under this scheme; it replaces the `1.1.x-SNAPSHOT` versions.
